@@ -1,0 +1,759 @@
+/* =============================
+   FORMULARIO GENERAL
+============================= */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  color: var(--color-text);
+  max-width: var(--max-width);
+  width: 100%;
+  gap: 20px;
+  font-family: var(--font-family-dashboard);
+  font-size: var(--font-size-p);
+}
+
+@media (max-width: 450px) {
+  .formulario {
+    background-color: transparent;
+    gap: 10px;
+    margin-bottom: 100px;
+  }
+}
+
+.form-aviso {
+  padding: 10px 15px;
+}
+
+.form-aviso.lista {
+  padding: 10px 0px;
+}
+
+.formulario-contenido {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.formulario-subtitulo {
+  font-weight: bolder;
+  font-family: var(--font-family-base);
+}
+
+.formulario-columna,
+.formulario-columna-nowrap {
+  flex: 1 1 350px;
+  padding: 10px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: start;
+  background-color: var(--color-sidebar);
+  box-shadow: var(--sombra-material);
+  border-radius: var(--border-radio-card);
+  transition: var(--transition-general);
+}
+
+.formulario-columna {
+  flex-wrap: wrap;
+}
+
+.input-group-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 15px;
+}
+
+.input-group-group .input-group {
+  flex: 1 1 300px;
+  padding: 0px;
+}
+
+.input-group,
+.input-group-nowrap {
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  padding: 5px 15px;
+}
+
+@media (max-width: 450px) {
+  .input-group-nowrap {
+    padding: 10px;
+  }
+}
+
+.form-label {
+  font-weight: bolder;
+  font-family: var(--font-family-base);
+}
+
+/* =============================
+   INPUTS CON ÍCONO
+============================= */
+.input-contenedor {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.input-icono {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 2.5rem;
+  background-color: var(--color-boton-datatable);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radio-elements);
+  transition: var(--transition-fondo);
+  font-size: 20px;
+  font-weight: lighter;
+  z-index: 2;
+}
+
+.input-contenedor:focus-within .input-icono {
+  background-color: var(--color-primario) !important;
+}
+
+.input-contenedor input,
+.input-contenedor textarea,
+.input-contenedor select {
+  width: 100%;
+  padding: 0.6rem 2.5rem 0.6rem 2.9rem;
+  border: 1px solid var(--color-boton-datatable);
+  border-radius: var(--border-radio-elements);
+  font-size: var(--font-size-p);
+  transition: var(--transition-general);
+  background-color: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.input-contenedor input:hover,
+.input-contenedor textarea:hover,
+.input-contenedor select:hover {
+  background-color: var(--color-hover);
+}
+
+.input-contenedor textarea {
+  resize: none;
+}
+
+.input-contenedor select {
+  appearance: none;
+  cursor: pointer;
+}
+
+/* =============================
+   SELECT2
+============================= */
+.select2-container--default .select2-selection--single {
+  border: 1px solid var(--color-boton-datatable);
+  height: 40px;
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-p);
+  background-color: var(--color-input-bg);
+  transition: var(--transition-general);
+}
+
+.select2-container--open .select2-selection {
+  border-color: var(--color-primario) !important;
+  box-shadow: var(--sombra-material);
+}
+
+.select2-container--default .select2-dropdown {
+  background-color: #f9f9f9;
+  border: 1px solid var(--color-input-bg);
+  border-radius: var(--border-radio-elements);
+}
+
+.select2-container--default .select2-results__option {
+  padding: 5px 12px;
+  color: #342e37;
+  font-size: var(--font-size-p);
+}
+
+.select2-container--default
+  .select2-results__option--highlighted[aria-selected] {
+  background-color: var(--color-primario);
+  color: white;
+}
+
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__rendered {
+  color: var(--color-text);
+}
+
+.select2-container--default
+  .select2-selection--single
+  .select2-selection__arrow {
+  top: 6px;
+  right: 8px;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+  color: #3f3f3f;
+  border: none;
+  outline: none;
+  font-size: var(--font-size-p);
+}
+
+.select2-container--default
+  .select2-search--dropdown
+  .select2-search__field:focus {
+  border: 2px solid var(--color-primario);
+}
+
+.select2-container--default.select2-container--focus
+  .select2-selection--single {
+  border-color: var(--color-primario);
+}
+
+.input-contenedor:has(.select2-container--focus) #input-icono-parent_id {
+  background-color: var(--color-primario) !important;
+}
+
+.input-contenedor input:focus,
+.input-contenedor textarea:focus,
+.input-contenedor select:focus {
+  border-color: var(--color-primario) !important;
+  box-shadow: var(--sombra-material);
+  outline: none;
+}
+
+.input-contenedor:focus-within .input-estado {
+  color: var(--color-primario) !important;
+}
+
+/* =============================
+   BOTONES FORMULARIO
+============================= */
+.formulario-acciones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .formulario-acciones {
+    gap: 10px;
+    z-index: 4;
+  }
+}
+
+@media (max-width: 450px) {
+  .input-contenedor input,
+  .input-contenedor textarea,
+  .input-contenedor select {
+    font-size: var(--font-size-xs);
+  }
+  .boton-form {
+    max-width: 100%;
+  }
+  .formulario-acciones.edit {
+    position: absolute;
+    bottom: 10px;
+    left: 0px;
+    padding: 0px 10px;
+  }
+}
+
+.boton-form {
+  flex: 1 1 150px;
+  display: inline-flex;
+  max-width: 200px;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  z-index: 1;
+  color: white;
+  font-size: var(--font-size-p);
+  border: none;
+  border-radius: var(--border-radio-elements);
+  overflow: hidden;
+  padding: 5px 15px;
+  cursor: pointer;
+  position: relative;
+  border: 2px solid transparent;
+  transition: var(--transition-general);
+}
+
+.boton-form:hover {
+  color: var(--color-bw-inverted);
+}
+
+.boton-form::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -210%;
+  width: 200%;
+  height: 100%;
+  background-color: var(--color-bw);
+  transform: skewX(-20deg);
+  z-index: -1;
+  transition: left 0.6s ease-in-out;
+}
+
+.boton-form:hover::after {
+  left: -40%;
+}
+
+.boton-form i {
+  font-size: 20px;
+}
+
+.boton-agregar {
+  background-color: var(--color-primario);
+}
+
+.boton-actualizar {
+  background-color: var(--color-primario);
+}
+
+.boton-limpiar {
+  background-color: var(--color-warning);
+  color: #000;
+}
+
+.boton-volver {
+  border: 2px solid var(--color-primario);
+  color: var(--color-primario);
+  background-color: var(--color-sidebar);
+}
+
+/* =============================
+   ESTILO SUBIDA DE IMAGEN CUSTOM
+============================= */
+.contenedor-upload {
+  width: 100%;
+  border-radius: var(--border-radio-elements);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 0px;
+}
+
+.upload-header {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border: 2px dashed var(--color-primario);
+  border-radius: var(--border-radio-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  gap: 0px;
+  box-shadow: var(--sombra-material);
+  background-color: var(--color-bg);
+  transition: var(--transition-general);
+}
+
+.upload-header.arrastrando {
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 10px var(--color-primario);
+}
+
+.upload-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--border-radio-card);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.upload-header img:hover {
+  filter: brightness(0.7);
+  transform: scale(1.1);
+}
+
+.upload-header i {
+  font-size: 4rem;
+  color: var(--color-primario);
+  z-index: 2;
+  position: relative;
+  transition: var(--transition-general);
+}
+
+.upload-header p {
+  text-align: center;
+  color: var(--color-muted);
+  font-size: var(--font-size-p);
+  transition: var(--transition-general);
+}
+
+.upload-header .info-imagen {
+  position: absolute;
+  text-align: center;
+  margin: 0;
+  font-size: var(--font-size-p);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+  padding: 15px;
+  border-radius: 0px 0px var(--border-radio-elements)
+    var(--border-radio-elements);
+  bottom: 0px;
+  color: white;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
+}
+
+.upload-footer {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-image {
+  flex: 1 1 150px;
+  color: white;
+  display: flex;
+  padding: 0.6rem 10px;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-p);
+  transition: var(--transition-general);
+  border: none;
+  cursor: pointer;
+}
+
+.boton-subir-imagen {
+  background-color: var(--color-boton-datatable);
+  border-radius: var(--border-radio-card);
+  max-width: 200px;
+}
+
+.boton-subir-imagen:hover {
+  background-color: var(--color-primario);
+}
+
+.boton-quitar-imagen {
+  background-color: var(--color-danger);
+  border-radius: var(--border-radio-card);
+  max-width: 200px;
+}
+
+.boton-quitar-imagen:hover {
+  background-color: #b6022f;
+}
+
+.info-imagen i {
+  font-size: 1.2rem;
+}
+
+#imagen {
+  display: none;
+}
+
+@media (max-width: 450px) {
+  .upload-header {
+    height: 250px;
+  }
+}
+
+/* =============================
+   CKEditor
+============================= */
+/* Fuerza a CKEditor a ocupar todo el ancho */
+.ck-editor {
+  width: 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.ck-editor__editable {
+  min-height: 200px;
+  /* puedes ajustarlo */
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+/* Fondo y color dentro del área editable */
+.ck-editor__editable {
+  background-color: var(--color-input-bg) !important;
+  /* color de fondo */
+  color: var(--color-text) !important;
+  /* color de texto */
+  font-family: var(--font-family-dashboard) !important;
+  font-size: var(--font-size-p);
+  line-height: 1.6 !important;
+  padding: 0px 12px !important;
+  transition: var(--transition-fondo-texto);
+}
+
+/* Cambiar el borde del área editable al hacer focus */
+.ck-editor__editable:focus {
+  border: 1px solid var(--color-primario) !important; /* Cambia var(--color-primario) por el color que quieras */
+  outline: none !important;
+}
+
+/* Cambiar el borde normal (sin focus) */
+.ck-editor__editable {
+  min-height: 200px;
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid var(--color-boton-datatable) !important; /* borde inferior */
+}
+
+/* Cambiar la cabecera (toolbar) del CKEditor */
+.ck.ck-toolbar {
+  background-color: var(
+    --color-boton-datatable
+  ) !important; /* fondo de toolbar */
+  border-top: 1px solid var(--color-boton-datatable) !important; /* borde inferior */
+  border-left: 1px solid var(--color-boton-datatable) !important; /* borde inferior */
+  border-right: 1px solid var(--color-boton-datatable) !important; /* borde inferior */
+  transition: var(--transition-fondo-texto) !important;
+}
+
+/* Cambiar color de botones dentro del toolbar */
+.ck.ck-toolbar .ck-button {
+  color: white !important; /* color de los iconos */
+}
+/* Botones activos en la toolbar */
+.ck.ck-toolbar .ck-button.ck-on {
+  background-color: var(
+    --color-primario
+  ) !important; /* Fondo cuando está activo */
+  color: #fff !important; /* Color del ícono/texto */
+}
+
+/* Opcional: borde redondeado o sombra */
+.ck.ck-toolbar .ck-button.ck-on {
+  border-radius: 4px;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+/* Cambiar fondo de botones al hover */
+.ck.ck-toolbar .ck-button:hover {
+  background-color: var(--color-primario) !important;
+  color: #fff !important;
+}
+
+@media (max-width: 768px) {
+  /* -------------------------
+   CKEditor: responsive fixes
+   Pegar al final de tu CSS
+   ------------------------- */
+  .ck-editor__editable {
+    line-height: 1 !important;
+    padding: 0px 10px !important;
+  }
+
+  /* Asegura que el editor y sus partes internas ocupen el 100% */
+  .ck-editor,
+  .ck-editor__top,
+  .ck-editor__main,
+  .ck-editor__editable,
+  .ck-editor__editable p {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Toolbar: permitir que los botones se envuelvan y/o se desplacen */
+  .ck-editor .ck-toolbar,
+  .ck-editor__top .ck-toolbar,
+  .ck.ck-toolbar {
+    display: flex !important;
+    flex-wrap: wrap !important; /* los botones bajan de línea en pantallas pequeñas */
+    gap: 6px !important;
+    align-items: center !important;
+    overflow-x: auto !important; /* fallback: permite scroll horizontal */
+    -webkit-overflow-scrolling: touch !important;
+    padding: 6px !important;
+  }
+
+  /* Asegura que el contenedor de elementos de la toolbar pueda envolver */
+  .ck.ck-toolbar .ck-toolbar__items,
+  .ck.ck-toolbar .ck-toolbar__items > * {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    min-width: 0 !important;
+  }
+
+  /* Evitar min-width forzado que obliga al overflow */
+  .ck.ck-toolbar .ck-toolbar__item,
+  .ck.ck-toolbar .ck-toolbar__group {
+    min-width: 0 !important;
+    white-space: normal !important;
+  }
+
+  /* Reducir padding/tamaño de botones en pantallas pequeñas */
+  .ck.ck-toolbar .ck-button {
+    padding: 6px !important;
+    min-width: 0 !important;
+  }
+
+  /* Íconos más pequeños */
+  .ck.ck-toolbar .ck-button svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  /* Evitar que los dropdowns sobrepasen la pantalla */
+  .ck .ck-dropdown__panel,
+  .ck .ck-balloon-panel,
+  .ck .ck-balloon-panel__content {
+    max-width: calc(100vw - 20px) !important;
+    box-sizing: border-box !important;
+    overflow: auto !important;
+  }
+
+  /* Editable: romper textos largos en varias líneas */
+  .ck-editor__editable {
+    word-wrap: break-word !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+  }
+
+  /* Mobile tweaks */
+  @media (max-width: 768px) {
+    .ck-editor__editable {
+      min-height: 140px !important;
+      font-size: 14px !important;
+    }
+    .ck.ck-toolbar {
+      gap: 4px !important;
+      padding: 4px !important;
+    }
+    .ck.ck-toolbar .ck-button {
+      padding: 4px !important;
+    }
+    .ck.ck-toolbar .ck-button svg {
+      width: 16px !important;
+      height: 16px !important;
+    }
+  }
+}
+
+/* =============================
+   GALERÍA DE MINIATURAS
+============================= */
+.preview-galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Miniaturas */
+.preview-galeria .imagen-miniatura {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border: 2px solid var(--color-borde);
+  border-radius: var(--border-radio-elements);
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.preview-galeria .imagen-miniatura:hover {
+  transform: scale(1.05);
+}
+
+/* Imagen dentro de la miniatura */
+.preview-galeria .imagen-miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Botón de agregar imágenes */
+.preview-galeria .boton-agregar-galeria {
+  width: 100px;
+  height: 100px;
+  border: 2px dashed var(--color-primario);
+  border-radius: var(--border-radio-elements);
+  background-color: var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: var(--color-primario);
+  cursor: pointer;
+  transition: var(--transition-fondo-texto), var(--transition-borde);
+}
+
+.preview-galeria .boton-agregar-galeria:hover {
+  background-color: var(--color-primario);
+  color: white;
+}
+
+.preview-galeria .boton-agregar-galeria i {
+  font-size: 40px;
+}
+
+.preview-galeria .placeholder-imagen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-input-bg);
+  transition: var(--transition-fondo-texto);
+  color: var(--color-muted);
+  text-align: center;
+  font-size: 12px;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.preview-galeria .placeholder-imagen i {
+  font-size: 28px;
+  color: var(--color-primario, #666);
+}
+
+.preview-galeria .placeholder-imagen p {
+  margin: 0px;
+  padding: 0px;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.imagen-miniatura {
+  position: relative;
+  display: inline-block;
+  margin: 5px;
+}
+
+.imagen-miniatura img {
+  max-width: 120px;
+  border-radius: 6px;
+}
+
+.btn-quitar-galeria {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.btn-quitar-galeria:hover{
+  background: var(--color-danger);
+}

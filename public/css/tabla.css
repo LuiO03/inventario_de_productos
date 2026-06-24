@@ -1,0 +1,796 @@
+/* ==========================================
+  TABLAS
+   ========================================== */
+
+/* ======= Tabla personalizada ======= */
+table {
+  background-color: var(--color-header) !important;
+  border-radius: var(--border-radio-elements) !important;
+  color: var(--color-text);
+  transition: var(--transition-fondo-texto);
+  margin: 0px;
+  font-size: var(--font-size-p);
+  font-family: var(--font-family-dashboard);
+  width: 100%;
+}
+
+table td {
+  text-align: start !important;
+}
+
+table td,
+table th {
+  vertical-align: middle !important;
+  padding-inline: 10px !important;
+  border: 1px solid var(--color-border);
+  transition: var(--transition-fondo-texto), var(--transition-borde);
+}
+
+table th:hover {
+  background-color: var(--color-hover) !important;
+}
+
+table thead {
+  background-color: var(--color-stripet-table) !important;
+  text-transform: capitalize;
+  transition: var(--transition-fondo-texto), var(--transition-borde);
+  border-top: 1px solid var(--color-table-head-border);
+  border-bottom: 1px solid var(--color-table-head-border);
+  height: 40px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--fw-bold);
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: transparent;
+  transition: var(--transition-fondo);
+}
+
+table tbody tr:nth-child(even) {
+  background-color: var(--color-stripet-table);
+  transition: var(--transition-fondo);
+  box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+table tbody tr:hover {
+  background-color: var(--color-hover) !important;
+}
+
+#tabla thead tr th{
+  text-align: center;
+}
+
+/* Estilo base para las celdas que contienen checkboxes */
+td.column-check-td, th.column-check-th {
+  cursor: pointer;
+  text-align: center;
+  min-width: 45px;
+  max-width: 100%;
+}
+
+td.column-check-td span, th.column-check-th span{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ocultar el checkbox original */
+.column-check-td input[type="checkbox"],
+.column-check-th input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  transition: var(--transition-fondo), var(--transition-borde);
+  background-color: var(--color-input-bg);
+  cursor: pointer;
+  position: relative;
+  border: 1px solid var(--color-text);
+  border-radius: 5px;
+}
+
+/* Al pasar el mouse */
+.column-check-td input[type="checkbox"]:hover,
+.column-check-th input[type="checkbox"]:hover {
+  border-color: var(--color-primario);
+}
+
+/* Cuando está activo (check marcado) */
+.column-check-td input[type="checkbox"]:checked,
+.column-check-th input[type="checkbox"]:checked {
+  background-color: var(--color-primario);
+}
+
+/* Icono de check (pseudo-elemento) */
+.column-check-td input[type="checkbox"]:checked::after,
+.column-check-th input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  width: 5px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Enfocado por teclado */
+.column-check-td input[type="checkbox"]:focus,
+.column-check-th input[type="checkbox"]:focus {
+  outline: 1px solid var(--color-bw);
+  outline-offset: 2px;
+}
+
+.fila-seleccionada, .fila-seleccionada:hover {
+  background-color: var(--color-selected-row) !important;
+  transition: background-color 0.1s ease-in-out;
+  color: var(--color-bw-inverted) !important;
+}
+
+.fila-seleccionada td {
+  color: var(--color-bw-inverted) !important;
+}
+
+.column-id-th {
+  min-width: 50px;
+  max-width: 100%;
+}
+
+#tabla .column-id-th{
+  text-align: start !important;
+}
+
+.column-id-td {
+  min-width: 50px;
+  max-width: 100%;
+  text-align: center !important;
+}
+.column-img-th{
+  width: 70px;
+  max-width: 100%;
+}
+.column-img-td {
+  width: 70px;
+  max-width: 100%;
+}
+/* =============================
+   PLACEHOLDER EN TABLA DE POSTS
+============================= */
+.placeholder-not-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--color-danger-pastel);
+  transition: var(--transition-fondo-texto);
+  color: var(--color-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  text-align: center;
+  gap: 1px;
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.05);
+  border: 1px solid var(--color-danger);
+}
+
+.placeholder-not-img i {
+  font-size: 25px;
+  color: var(--color-danger);
+  line-height: 1;
+}
+
+.placeholder-not-img span {
+  font-size: 10px;
+  margin-top: -2px;
+  display: none;
+}
+
+.avatar-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.column-estado-th {
+  width: 90px;
+  max-width: 100%;
+}
+
+#tabla .column-estado-th{
+  text-align: center !important;
+}
+.column-estado-td {
+  width: 90px;
+  max-width: 100%;
+  text-align: center !important;
+}
+
+.column-user-td{
+  text-align: center !important;
+}
+
+.column-entidad-td{
+  text-transform: capitalize;
+}
+
+.column-estado-post-td, .column-estado-post-th{
+  width: 110px;
+  max-width: 100%;
+}
+
+.column-estado-post-td .medalla{
+  width: 100%;
+}
+
+.column-name-td, .column-rol-td{
+  color: var(--color-bw);
+}
+
+.column-various-data{
+  display: flex;
+  gap: 5px;
+}
+
+.column-hidden-data{
+  display: none;
+}
+
+.column-opciones-th,.column-opciones-td {
+  width: 320px;
+  max-width: 100%;
+}
+/*
+.column-opciones-sm-th,.column-opciones-sm-td {
+  width: 155px;
+  max-width: 100%;
+}*/
+
+.column-opciones-sm-td .table-botones{
+  display: flex;
+  flex-wrap: nowrap;
+}
+.column-opciones-xs-td .table-botones{
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.column-opciones-xs-td .table-botones .boton-icon{
+  background-color: transparent;
+}
+
+.column-correo-th, .column-correo-td {
+  max-width: 140px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.column-opciones-sm-td .table-botones .boton-text{
+  display: none;
+}
+
+.column-rol-td{
+  font-weight: bolder;
+}
+
+@media (min-width: 500px){
+  .column-opciones-sm-td .table-botones .boton-icon{
+    background-color: transparent;
+  }
+}
+
+#tablaSubcategorias .column-descripcion-th, #tablaSubcategorias .column-descripcion-td {
+  display: none;
+}
+
+.avatar-iniciales {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-weight: bolder;
+  font-family: var(--font-family-base);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  padding-top: 1px;
+  margin: 0px auto;
+  text-transform: uppercase;
+}
+
+.column-mbdata-td{
+  display: none;
+  color: var(--color-muted);
+}
+
+.column-fecha-hidden-th, .column-fecha-hidden-td {
+  display: none;
+}
+@media (max-width: 1100px){
+  .column-img-th, .column-img-td{
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 1100px){
+  .column-opciones-sm-td .table-botones {
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 490px) and (max-width: 768px){
+  table td .table-botones .btn .boton-icon{
+    background-color: transparent;
+  }
+  
+}
+@media (max-width: 768px) {
+
+  table td .table-botones .btn .boton-text{
+    display: none;
+  }
+
+  table td .table-botones .btn {
+    max-width: 40px;
+  }
+
+  #tablaSubcategorias .column-descripcion-th, #tablaSubcategorias .column-descripcion-td {
+    display: flex;
+  }
+
+  .column-estado-post-td .medalla{
+    flex-direction: row !important;
+    justify-content: right;
+    width: auto;
+    position: absolute;
+    top: 50px;
+    right: 15px;
+  }
+
+  .column-check-th, .column-check-td, 
+  .column-id-th, .column-id-td, 
+  .column-img-th, .column-img-td, 
+  .column-telefono-th, .column-telefono-td, 
+  .column-apellido-th, .column-apellido-td,
+  .column-user-th, .column-user-td,
+  .column-autor-th, .column-autor-td,
+  .column-fecha-th, .column-fecha-td,
+  .column-fecha-hidden-th, .column-fecha-hidden-td,
+  .column-result-td, .column-result-th{
+    display: none !important;
+  }
+
+  .td-icono-agente{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 40px;
+  }
+
+  .column-name-td{
+    font-weight: bolder;
+    font-size: 17px;
+    font-family: var(--font-family-base);
+    padding-right: 65px !important;
+  }
+
+  .column-hidden-data{
+    display: inline;
+  }
+
+  .column-mbdata-td{
+    font-weight: bolder;
+    display: inline;
+  }
+  
+  .column-descripcion-td, .column-correo-td, 
+  .column-rol-td, .column-visitas-td, 
+  .column-detalle-td, .column-entidad-td,
+  .column-ip-td, .column-agente-td,
+  .column-fecha-acceso-td{
+    font-size: var(--font-size-xs);
+  }
+  .column-rol-td{
+    font-family: var(--font-family-base);
+  }
+  .column-estado-th  {
+    width: auto;
+  }
+  .column-estado-td {
+    flex-direction: row !important;
+    justify-content: right;
+    width: auto;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+  }
+  .column-estado-td .medalla .medalla-text{
+    display: none;
+  }
+  .tabla-responsive thead {
+    display: none;
+  }
+
+  .tabla-responsive{
+    background-color: transparent !important;
+  }
+
+  .tabla-responsive tbody{
+    flex-wrap: wrap;
+    display: flex;
+    width: 100%;
+    gap: 5px;
+  }
+
+  .tabla-responsive tr{
+    flex: 1 1 200px; /* 3 columnas */
+    box-sizing: border-box;
+    position: relative;
+  }
+
+  .tabla-responsive,
+  .tabla-responsive tr,
+  .tabla-responsive td {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+    border: none;
+  }
+
+  .tabla-responsive tbody tr:nth-child(odd), .tabla-responsive tbody tr:nth-child(even) {
+    background-color: var(--color-card-bg);
+    box-shadow: none;
+  }
+
+  .tabla-responsive tr:hover {
+    background-color: var(--color-hover);
+  }
+
+  .tabla-responsive tr {
+    margin-bottom: 10px;
+    background-color: var(--color-sidebar);
+    /*border: 1px solid var(--color-border);*/
+    border-radius: var(--border-radio-card);
+    padding: 15px;
+    transition: var(--transition-borde), var(--transition-fondo);
+  }
+
+  .tabla-responsive td[data-label] {
+    display: flex;
+    align-items: flex-start;
+    border: none;
+  }
+  /*
+  .tabla-responsive td[data-label]::before {
+    content: attr(data-label);
+    font-weight: 700;
+    min-width: 100px;
+    max-width: 110px;
+    flex-shrink: 0;     /* no se reduce
+    text-align: left;
+    display: inline-block;
+  }
+  */
+  .tabla-responsive td:last-child {
+    border: none;
+  }
+
+  /* Para las filas del cuerpo */
+  .tabla-responsive tbody tr td:last-child {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 490px) {
+  .column-opciones-sm-td{
+    width: 100%;
+    max-width: 100%;
+  }
+  .column-opciones-sm-td .table-botones .boton-text{
+    display: flex;
+  }
+
+  .column-opciones-sm-td .table-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .column-opciones-sm-td .table-botones .boton{
+    flex: 1 1 120px;
+    max-width: 100%;
+  }
+
+  table td .table-botones .btn .boton-text{
+    display: flex;
+  }
+
+  table td .table-botones .btn {
+    max-width: 100%;
+  }
+  
+  table td,
+  table th {
+    padding-inline: 0px !important;
+  }
+}
+
+/* ==== BOTONES DE TABLA (editar, eliminar, etc.) ==== */
+/*
+table thead tr th:last-child,table tbody tr td:last-child   {
+  max-width: 350px !important;
+}*/
+
+table td .table-botones {
+  max-width: 100%;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+table .btn {
+  flex: 1 1 80px;
+  max-width: 95px;
+  /*width: min-content;*/
+  min-width: 40px;
+  min-height: 35px;
+  border: none;
+  border-radius: var(--border-radio-elements);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  color: whitesmoke;
+  font-size: var(--font-size-xs);
+  margin: 2px 0px;
+  padding: 0px;
+}
+
+#tablaSubcategorias .btn{
+  max-width: 40px;
+  min-height: 35px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  color: whitesmoke;
+  font-size: var(--font-size-xs);
+  margin: 2px 0px;
+  padding: 0px;
+}
+
+#tablaSubcategorias .btn .boton-icon{
+  background-color: transparent;
+  height: 100%;
+  width: 40px;
+  display: flex;
+  font-size: 17px;
+  align-items: center;
+  justify-content: center;
+  transition: width 200ms ease, font-size 0.1s ease;
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: whitesmoke;
+}
+
+#tablaSubcategorias .btn .boton-text{
+  display: none;
+}
+
+@media (max-width: 468px) {
+  #tablaSubcategorias .btn{
+    flex: 1 1 80px;
+    max-width: 100%;
+  }
+  #tablaSubcategorias .btn .boton-text{
+    display: flex;
+  }
+  #tablaSubcategorias .btn .boton-icon{
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+  #tablaSubcategorias .btn:hover .boton-text{
+    color: transparent;
+  }
+  #tablaSubcategorias .btn:hover .boton-icon{
+    width: 100%;
+    border-left: none;
+    right: 0;
+    justify-content: center;
+    font-size: 20px;
+  }
+
+  #tablaSubcategorias .btn:active .boton-icon i {
+    transform: scale(0.85);
+  }
+}
+
+/* ==== ANIMACIÓN DE FILAS ==== */
+/*
+.tabla-responsive tbody tr {
+  animation: slideInLeft 0.3s ease-in-out;
+}*/
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ==== BOTONES DE TABLA ==== */
+/* TEXTO del botón */
+table .btn .boton-text {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  padding-right: 40px;
+  align-items: center;
+}
+
+/* ÍCONO */
+table .btn .boton-icon{
+  height: 100%;
+  width: 40px;
+  display: flex;
+  font-size: 17px;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.2s ease, font-size 0.1s ease;
+  background-color: rgba(0, 0, 0, 0.2);
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: whitesmoke;
+}
+
+/* HOVER EFFECTS */
+table .btn:hover .boton-text{
+  color: transparent;
+}
+
+table .btn:hover .boton-icon{
+  width: 100%;
+  border-left: none;
+  right: 0;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Active */
+table .btn:active .boton-icon i{
+  transform: scale(0.85);
+}
+
+
+/* =============================
+   SWITCH EN TABLA
+============================= */
+.switch-tabla {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.switch-tabla input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--color-card-bg);
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+.switch-tabla input:checked + .slider {
+  background-color: var(--color-primario);
+}
+
+.switch-tabla input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+/* =============================
+   MENÚ OPCIONES MOVIL
+============================= */
+.menu-opciones-movil {
+  position: relative;
+  display: none;
+}
+
+.btn-menu {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--color-bw);
+  transition: var(--transition-texto);
+  z-index: 10;
+}
+
+.menu-lista {
+  position: absolute;
+  right: 30px;
+  top: -10px;
+  list-style: none;
+  margin: 0;
+  padding: 5px;
+  background: var(--color-card-bg);
+  border-radius: 8px;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: var(--sombra-material);
+  min-width: 120px;
+  z-index: 3;
+  animation: zoomIn 0.2s ease-in-out;
+}
+
+.menu-lista li {
+  margin: 0;
+}
+
+.menu-lista li .boton{
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .menu-opciones-movil {
+    display: flex;
+  }
+}

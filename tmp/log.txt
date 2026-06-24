@@ -1,0 +1,201 @@
+Array
+(
+)
+Array
+(
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => backiee-106349.jpg
+            [full_path] => backiee-106349.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpAF8B.tmp
+            [error] => 0
+            [size] => 2623969
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => colorful_geometric_lines_light_abstraction_4k_8k_hd_abstract-7680x4320.jpg
+            [full_path] => colorful_geometric_lines_light_abstraction_4k_8k_hd_abstract-7680x4320.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php3C20.tmp
+            [error] => 0
+            [size] => 1493488
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => beach_sunset_seascape_4k-3840x2160.jpg
+            [full_path] => beach_sunset_seascape_4k-3840x2160.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php12A1.tmp
+            [error] => 0
+            [size] => 2419852
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => abstract_stripes_4k_hd-3840x2160.jpg
+            [full_path] => abstract_stripes_4k_hd-3840x2160.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php3766.tmp
+            [error] => 0
+            [size] => 929036
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => backiee-106349.jpg
+            [full_path] => backiee-106349.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php4666.tmp
+            [error] => 0
+            [size] => 2623969
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => backiee-106349.jpg
+            [full_path] => backiee-106349.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php97C3.tmp
+            [error] => 0
+            [size] => 2623969
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => 9096-stairs-download-free-image.jpg
+            [full_path] => 9096-stairs-download-free-image.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php4882.tmp
+            [error] => 0
+            [size] => 1730467
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => 84920904_p0.jpg
+            [full_path] => 84920904_p0.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php973D.tmp
+            [error] => 0
+            [size] => 2719955
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => 84920904_p0.jpg
+            [full_path] => 84920904_p0.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php6130.tmp
+            [error] => 0
+            [size] => 2719955
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => b265f1d.jpg
+            [full_path] => b265f1d.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpBF3A.tmp
+            [error] => 0
+            [size] => 1309071
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => big_tiger-5120x2880.jpg
+            [full_path] => big_tiger-5120x2880.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php36EA.tmp
+            [error] => 0
+            [size] => 2798709
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => aj-ramos-tusk-4.jpg
+            [full_path] => aj-ramos-tusk-4.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php946A.tmp
+            [error] => 0
+            [size] => 591491
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => big_tiger-5120x2880.jpg
+            [full_path] => big_tiger-5120x2880.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php5B64.tmp
+            [error] => 0
+            [size] => 2798709
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => 3d_letter_v_lg_v30_stock-2560x1440.jpg
+            [full_path] => 3d_letter_v_lg_v30_stock-2560x1440.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php82FD.tmp
+            [error] => 0
+            [size] => 160800
+        )
+
+)
+Array
+(
+    [upload] => Array
+        (
+            [name] => big_tiger-5120x2880.jpg
+            [full_path] => big_tiger-5120x2880.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php57C1.tmp
+            [error] => 0
+            [size] => 2798709
+        )
+
+)

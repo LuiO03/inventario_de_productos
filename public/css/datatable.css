@@ -1,0 +1,245 @@
+/* ==== DATATABLES: CONTENEDORES Y ESTRUCTURA GENERAL ==== */
+
+.dt-container {
+  font-size: var(--font-size-p);
+  font-family: var(--font-family-dashboard);
+}
+
+.dt-info{
+  margin-top: 10px!important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.dt-paging{
+  margin-top: 10px!important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.orden-icon{
+  color: var(--color-primario)!important;
+}
+.orden-icon-none{
+  color: var(--color-muted)!important;
+}
+.orden-icon, .orden-icon-none{
+  font-size: 15px !important;
+  margin-right: 5px !important;
+  transition: var(--transition-general);
+}
+
+
+
+/* ==== DATATABLES: ESTILOS DE FUNCIONES FOCUS, HOVER, SELECTED ==== */
+
+.dt-length select,
+.dt-search input[type="search"]
+{
+  border: 1px solid var(--color-boton-datatable);
+  border-radius: var(--border-radio-elements);
+  background-color: var(--color-input-bg);
+  color: var(--color-texto);
+  transition: var(--transition-general);
+}
+
+.dt-search input[type="search"]:focus,
+.dt-length select:focus,
+.dt-paging .page-item .page-link:focus{
+  border-color: var(--color-primario);
+  box-shadow: var(--sombra-material);
+  outline: none;
+}
+
+/* ==== DATATABLES: BUSCADOR ==== */
+
+.dt-search {
+  width: 100% !important;
+  position: relative;
+}
+
+.dt-search input[type="search"] {
+  height: 38px !important;
+  width: 100% !important;
+  padding: 0.4rem 1.5rem 0.4rem 2.8rem;
+}
+
+.dt-search input[type="search"]::placeholder{
+  color: var(--color-placeholder);
+  transition: var(--transition-general);
+}
+
+.dt-search input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.dt-search::before {
+  content: "\f0cf"; /* ri-search-line */
+  font-family: "remixicon";
+  position: absolute;
+  left: 7px;
+  top: 0%;
+  height: 100%;
+  width: 2.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  pointer-events: none;
+  background-color: var(--color-boton-datatable);
+  transition: var(--transition-general);
+  border-radius: var(--border-radio-elements);
+}
+
+.dt-search:focus-within::before {
+  background-color: var(--color-primario);
+  font-size: 1.4rem;
+}
+
+.dt-search .clear-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-family: "remixicon";
+  cursor: pointer;
+  display: none;
+}
+
+.dt-search label {
+  display: none;
+}
+
+/* ==== SELECT DE CANTIDAD DE FILAS ==== */
+
+.dt-length select {
+  margin-left: 7px;
+  height: 38px;
+  cursor: pointer;
+}
+
+/* Contenedor padre para posicionamiento relativo */
+.dt-length label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Estilo del select */
+.dt-length label select.form-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 150px !important;
+  height: 38px !important;
+}
+
+/* Flechita personalizada con RemixIcon */
+.dt-length label::after {
+  content: "\ea4e"; /* flecha hacia abajo (ri-arrow-down-s-line) */
+  font-family: 'remixicon';
+  position: absolute;
+  right: 0px;
+  top: 0%;
+  height: 100%;
+  width: 2.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-boton-datatable);
+  pointer-events: none;
+  color: white;
+  font-size: 1.3rem;
+  transition: var(--transition-general);
+  border-radius: var(--border-radio-elements);
+}
+
+.dt-length label:has(select:focus)::after {
+  background-color: var(--color-primario);
+  font-size: 1.5rem;
+}
+
+/* ==== INFO DE FILAS MOSTRADAS ==== */
+
+.dt-info {
+  color: var(--color-texto);
+}
+
+/* ==== PAGINACIÓN ==== */
+
+.dt-paging .page-item .page-link{
+  margin: 3px;
+  border: 1px solid var(--color-muted);
+  border-radius: var(--border-radio-elements);
+  background-color: var(--color-stripet-table);
+  color: var(--color-texto);
+  transition: var(--transition-general);
+  font-size: var(--font-size-p);
+}
+
+.dt-paging .page-item .page-link:hover{
+  background-color: var(--color-primario);
+  color: white;
+  box-shadow: var(--sombra-material);
+}
+
+.dt-paging li.page-item.disabled button.page-link{
+  background-color: var(--color-header);
+  color: var(--color-muted);
+  box-shadow: none;
+  cursor: not-allowed;
+  pointer-events: none;
+  
+}
+
+.dt-paging li.page-item.disabled button.page-link i{
+  color: var(--color-muted) !important;
+  transition: var(--transition-general);
+}
+
+.dt-paging .page-item.active .page-link {
+  background-color: var(--color-boton-datatable);
+  color: white;
+  font-weight: bold;
+  border-color: var(--color-boton-datatable);
+}
+
+@media (max-width: 576px) {
+  .dt-paging .page-item .text-label {
+    display: none;
+  }
+}
+
+/* ==== ICONOS DE ORDENAMIENTO (REMIXICON) ==== */
+
+.dt-column-order {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 5px; /* separa el icono del texto */
+  vertical-align: middle;
+}
+
+.dt-column-order i {
+  font-size: 1rem; /* o ajústalo a tu preferencia */
+  line-height: 1;
+  color: var(--color-muted); /* o el color que prefieras */
+}
+
+th .dt-column-order::before,
+th .dt-column-order::after {
+  display: none !important;
+  content: none !important;
+}
+
+th.dt-orderable-asc::after,
+th.dt-orderable-desc::after,
+th.dt-ordering-asc::after,
+th.dt-ordering-desc::after {
+  content: none !important;
+  display: none !important;
+}
